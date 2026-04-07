@@ -83,7 +83,7 @@ jobs:
           IMAGE_TAG: ${{ steps.prep.outputs.tag }}
 
       - name: Sleep for 10 seconds
-        run: sleep 10
+        run: sleep 15
 
       - name: Test (docker-compose)
         run: make integration
